@@ -1,0 +1,81 @@
+{
+  "projectType": "saas",
+  "projectName": "Telenet",
+  "projectDescription": "Fiber optic internet service provider offering high-speed connectivity with WiFi 6 routers and 24/7 support",
+  "theme": "almond",
+  "primaryColor": "#f1d262",
+  "lightColor": "#7c6c34",
+  "darkColor": "#19160b",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "features",
+              "why-telenet"
+            ]
+          },
+          {
+            "group": "Plans & Services",
+            "pages": [
+              "plans/overview",
+              "plans/residential",
+              "plans/pro-gaming",
+              "plans/comparison"
+            ]
+          },
+          {
+            "group": "Getting Connected",
+            "pages": [
+              "getting-connected/coverage-check",
+              "getting-connected/installation",
+              "getting-connected/equipment"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "support/faq",
+              "support/contact",
+              "support/troubleshooting",
+              "support/technical-specs"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "About",
+        "groups": [
+          {
+            "group": "Company",
+            "pages": [
+              "about/our-story",
+              "about/coverage-area",
+              "about/terms-of-service"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "High-speed fiber optic internet up to 1000 Mbps",
+    "Symmetric upload and download speeds",
+    "WiFi 6 and WiFi 6E routers included",
+    "24/7 technical support",
+    "Free installation and mesh repeaters",
+    "Fixed IP address option for Pro Gaming plan"
+  ],
+  "publicApiSurface": [
+    "Hero component with rotating carousel",
+    "Plans component with pricing cards",
+    "Coverage component with interactive map",
+    "FAQ accordion component",
+    "Globe visualization component",
+    "WhatsApp contact button"
+  ]
+}
